@@ -29,7 +29,7 @@ Available datasheets and manuals are in [`device-information/`](device-informati
 
 ### New control System
 
-The new gate control system is built around a **CONTROLLINO MAXI** PLC (ATmega2560, Arduino compatible). The PLC drives one **Schneider Electric ATV320** variable frequency drive (VFD) per gate door over **Modbus RTU (RS485)**. The PLC hosts a **Modbus TCP/IP** server for control and monitoring over LAN. Emergency stop functionality (STO - Safe Torque Off) is hardwired directly to VFS's. VFD direct local control is available as backup.
+The new gate control system is built around a **CONTROLLINO MAXI** PLC (ATmega2560, Arduino compatible). The PLC drives one **Schneider Electric ATV320** variable frequency drive (VFD) per gate door over **Modbus RTU (RS485)**. The PLC hosts a **Modbus TCP/IP** server for control and monitoring over LAN. Emergency stop functionality (STO - Safe Torque Off) is hardwired directly to VFDs. VFD direct local control is available as backup.
 
 2026-11-23: The gate (Modbus TCP/IP server) is currently controlled by a device from the project [ufAccessControlSystem](https://gitlab.mikrofabriken.se/mikrofabriken/ufaccesscontrolsystem) (limited access) acting as a gateway between the gate and Mikrofabriken users at [Slack](https://slack.com/intl/en-gb/).
 
@@ -70,7 +70,7 @@ Files considered "more important" are versioned by date in the file or folder na
 | 2026-03 | Gate moving and partly functional. Password is required to access gate controller (FEIG TST-FUZ**) settings, but password for gate controller was not available. Gate controller was dismantled and an effort was made to brute force guess the controller password with an Arduino Uno. 65536 (0xFFFF) passwords were tested over an ~8 day period, but there was no success. |
 | 2026-04 | Due to the failed password guessing project, it was decided to build a complete new control system for the gate. A second hand VFD was purchased for testing and evaluation purposes. |
 | 2026-05 | Gate center support installed and related ground work |
-| 2026-07 | Testing and evaluating new motor VFD's. Designing new control system. |
+| 2026-07 | Testing and evaluating new motor VFDs. Designing new control system. |
 | 2026-08 | Assembly of new control system. |
 | 2026-09 | Installation of new control system and required cables for the gate. |
 | 2026-09-22 | An attempt to calibrate gate lever shaft positions resulted in complete failure. Previous position indication system was deemed inadequate due to crosstalk between sensors and it was decided to manufacture a new position indication system. |
