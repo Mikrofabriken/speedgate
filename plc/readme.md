@@ -45,7 +45,7 @@ Recommended gate control user functionality in [Slack](https://slack.com/intl/en
 
 ## Access PLC Modbus TCP/IP server
 
-The cross-platform software [https://github.com/serhmarch/ModbusTools/](https://github.com/serhmarch/ModbusTools/) can be used for monitoring and control of the PLC Modbus TCP/IP server. A MosbusTools client program setup file (gate-plc-communication_***.mbc) is available at [`communication/modbustools-setup/`](communication/modbustools-setup).
+The cross-platform software [https://github.com/serhmarch/ModbusTools/](https://github.com/serhmarch/ModbusTools/) can be used for monitoring and control of the PLC Modbus TCP/IP server. A ModbusTools client program setup file (gate-plc-communication_***.mbc) is available at [`communication/modbustools-setup/`](communication/modbustools-setup).
 
 ## Serial debug
 
