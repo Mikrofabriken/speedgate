@@ -1,7 +1,7 @@
 # Mikrofabrikens bifolding speedgate
 
 ## Overview
-Mikrofabriken purchased a second hand motorized two-door bifolding gate in xxxx-xx. It has been installed, heavily modified and is currently in use on the premises. This repository is a collection of technical details about the gate and specifically the new in-house made control system.
+Mikrofabriken purchased a second hand motorized two-door bifolding gate. It has been installed, heavily modified and is currently in use on the premises. This repository is a collection of technical details about the gate and specifically the new in-house made control system.
 
 ![IMAGE](images-public/gate-front.jpg)
 
