@@ -66,12 +66,12 @@ Files considered "more important" are versioned by date in the file or folder na
 | 2023-05-29 | Gate purchased via auction site PS Auktion. Item purchase cost: 25,000 SEK |
 | 2023-06-19 | Gate collected in Hörby, Sweden. |
 | 2025-12 | Gate pillar support ground work and gate mounted |
-| 2026-03 | Gate moving and partly functional. Password is required to access gate controller (FEIG TST-FUZ**) settings, but password for gate controller was not available. Gate controller was dismantled and an effort was made to brute force guess the controller password with an Arduino Uno. 65536 (0xFFFF) passwords were tested over an ~8 day period, but there was no success. |
+| 2026-03 | Gate moving and partly operational. Password is required to access gate controller (FEIG TST-FUZ**) settings, but password for gate controller was not available. Gate controller was dismantled and an effort was made to brute force guess the controller password with an Arduino Uno. 65536 (0xFFFF) password combinations were tested over an ~8 day period, but there was no success. |
 | 2026-04 | Due to the failed password guessing project, it was decided to build a complete new control system for the gate. A second hand VFD was purchased for testing and evaluation purposes. |
-| 2026-05 | Gate center support installed and related ground work |
+| 2026-05 | Gate center ground support installed and related ground work done. |
 | 2026-07 | Testing and evaluating new motor VFDs. Designing new control system. |
 | 2026-08 | Assembly of new control system. |
 | 2026-09 | Installation of new control system and required cables for the gate. |
-| 2026-09-22 | An attempt to calibrate gate lever shaft positions resulted in complete failure. Previous position indication system was deemed inadequate due to crosstalk between sensors and it was decided to manufacture a new position indication system. |
+| 2026-09-22 | An attempt to calibrate gate positions (fully and pre- open/closed) resulted in complete failure. Previous position indication system was deemed inadequate due to crosstalk between sensors and it was decided to manufacture a new position indication system. |
 | 2026-10 | New position indication system designed and manufactured. Both motor assemblies removed and re-installed with new position indication systems. |
 | 2026-11-22 | Gate with new control system commissioned. |
