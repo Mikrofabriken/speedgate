@@ -63,9 +63,8 @@ Files considered "more important" are versioned by date in the file or folder na
 
 | Date | Event |
 |:-----|:------|
-| YYYY-MM-DD | Gate purchased. More info. |
-| YYYY-MM-DD | Gate collected in xxx. More info and device history. |
-| | Lots of events?? |
+| 2023-05-29 | Gate purchased via auction site PS Auktion. Item purchase cost: 25,000 SEK |
+| 2023-06-19 | Gate collected in Hörby, Sweden. |
 | 2025-12 | Gate pillar support ground work and gate mounted |
 | 2026-03 | Gate moving and partly functional. Password is required to access gate controller (FEIG TST-FUZ**) settings, but password for gate controller was not available. Gate controller was dismantled and an effort was made to brute force guess the controller password with an Arduino Uno. 65536 (0xFFFF) passwords were tested over an ~8 day period, but there was no success. |
 | 2026-04 | Due to the failed password guessing project, it was decided to build a complete new control system for the gate. A second hand VFD was purchased for testing and evaluation purposes. |
